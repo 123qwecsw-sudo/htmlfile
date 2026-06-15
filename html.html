@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eaeded;
+}
+
+/* Navbar */
+.navbar{
+    background:#131921;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 20px;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.logo h2{
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+}
+
+.location{
+    display:flex;
+    flex-direction:column;
+    font-size:12px;
+}
+
+.location strong{
+    font-size:14px;
+}
+
+.search-box{
+    flex:1;
+    display:flex;
+    min-width:250px;
+    max-width:800px;
+}
+
+.search-box select{
+    padding:12px;
+    border:none;
+    background:#f3f3f3;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    border:none;
+    outline:none;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#febd69;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.nav-links div{
+    display:flex;
+    flex-direction:column;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.nav-links strong{
+    font-size:14px;
+}
+
+.cart{
+    font-size:16px !important;
+    font-weight:bold;
+}
+
+/* Sub Nav */
+.sub-nav{
+    background:#232f3e;
+    padding:12px 20px;
+    display:flex;
+    gap:20px;
+    overflow:auto;
+}
+
+.sub-nav a{
+    color:white;
+    text-decoration:none;
+    white-space:nowrap;
+}
+
+/* Hero */
+.hero{
+    height:400px;
+    background:url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1600")
+    center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(255,255,255,.9);
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+/* Products */
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    color:#555;
+}
+
+/* Footer */
+footer{
+    background:#131921;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+}
+
+/* Tablet */
+@media(max-width:992px){
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .navbar{
+        justify-content:center;
+    }
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .hero{
+        height:250px;
+    }
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .search-box{
+        order:3;
+        width:100%;
+    }
+
+    .nav-links{
+        width:100%;
+        justify-content:space-around;
+    }
+
+    .sub-nav{
+        gap:15px;
+    }
+}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>amazon</h2>
+        </div>
+
+        <div class="location">
+            <span>Deliver to</span>
+            <strong>Pakistan</strong>
+        </div>
+
+        <div class="search-box">
+            <select>
+                <option>All</option>
+            </select>
+            <input type="text" placeholder="Search Amazon">
+            <button>🔍</button>
+        </div>
+
+        <div class="nav-links">
+            <div>
+                <span>Hello, Sign in</span>
+                <strong>Account & Lists</strong>
+            </div>
+
+            <div>
+                <span>Returns</span>
+                <strong>& Orders</strong>
+            </div>
+
+            <div class="cart">
+                🛒 Cart
+            </div>
+        </div>
+    </header>
+
+    <!-- Secondary Nav -->
+    <nav class="sub-nav">
+        <a href="#">☰ All</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">Customer Service</a>
+        <a href="#">Registry</a>
+        <a href="#">Gift Cards</a>
+        <a href="#">Sell</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Amazon Clone</h1>
+            <p>Shop millions of products at great prices.</p>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Electronics</h3>
+            <p>Latest gadgets and accessories.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Fashion</h3>
+            <p>Trending styles for everyone.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Home Essentials</h3>
+            <p>Everything for your home.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Gaming</h3>
+            <p>Consoles and accessories.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Books</h3>
+            <p>Explore best sellers.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Fitness</h3>
+            <p>Gear for healthy living.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Mobile Phones</h3>
+            <p>Top brands & deals.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Laptops</h3>
+            <p>Work and gaming laptops.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Amazon Clone. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
